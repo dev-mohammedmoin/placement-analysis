@@ -1,0 +1,501 @@
+USN,Name,Department,CGPA,Technical_Skills,Internship,Company,Package_LPA,Placement_Status,Batch
+1TJ22EC001,Kiran Khan,ECE,8.24,"CSS, Python, Java, SQL",Yes,None,0.0,Unplaced,2026
+1TJ24IS001,Yash Desai,ISE,6.83,"Python, C++, CSS",No,None,0.0,Unplaced,2028
+1TJ24AI001,Kriti Das,AIML,7.24,"Python, Machine Learning, Java",Yes,None,0.0,Unplaced,2028
+1TJ22ME001,Lakshmi Das,ME,7.94,"Python, SQL, C++, CSS",Yes,Cognizant,6.05,Placed,2026
+1TJ24AI002,Kiran Agarwal,AIML,7.76,"Machine Learning, Python, JavaScript",Yes,Capgemini,6.41,Placed,2028
+1TJ23AI001,Rakesh Sharma,AIML,9.07,"SQL, C++, Java",Yes,Capgemini,6.41,Placed,2027
+1TJ21AI001,Jhanvi Gupta,AIML,8.47,"Machine Learning, Python, Data Science, Java, JavaScript",Yes,Capgemini,6.44,Placed,2025
+1TJ21EC001,Siddharth Iyer,ECE,6.99,"Java, Python",No,None,0.0,Unplaced,2025
+1TJ23CS001,Meera Gupta,CSE,7.56,"SQL, Python, Data Science, CSS, C++",Yes,None,0.0,Unplaced,2027
+1TJ23EC001,Priya Mishra,ECE,7.15,"Machine Learning, Java, Python",Yes,Wipro,4.7,Placed,2027
+1TJ23EC002,Meera Gowda,ECE,7.57,"HTML, C++, SQL",Yes,Accenture,6.26,Placed,2027
+1TJ21CS001,Pallavi Nair,CSE,7.04,"JavaScript, SQL, HTML, Python",No,None,0.0,Unplaced,2025
+1TJ24IS002,Ali Verma,ISE,9.55,"HTML, JavaScript, SQL, Data Science",Yes,Infosys,6.1,Placed,2028
+1TJ21ME001,Vikram Joshi,ME,5.76,"C++, HTML, CSS, Python",No,None,0.0,Unplaced,2025
+1TJ21CS002,Arjun Desai,CSE,9.67,"C++, Data Science, JavaScript, Java",No,None,0.0,Unplaced,2025
+1TJ21CS003,Sandeep Joshi,CSE,6.44,"Machine Learning, Data Science, SQL",No,None,0.0,Unplaced,2025
+1TJ23EC003,Kavya Iyer,ECE,7.76,"Machine Learning, Python, CSS, C++",No,Wipro,4.99,Placed,2027
+1TJ22CS001,Divya Prasad,CSE,7.28,"Java, Python, CSS, SQL, HTML",No,None,0.0,Unplaced,2026
+1TJ21IS001,Sneha Agarwal,ISE,8.52,"Python, Machine Learning, JavaScript, SQL, Data Science",Yes,None,0.0,Unplaced,2025
+1TJ24AI003,Anjali Singh,AIML,7.88,"Python, Machine Learning, SQL",Yes,None,0.0,Unplaced,2028
+1TJ24IS003,Rohit Agarwal,ISE,6.26,"Python, C++, Java, HTML, Data Science",No,None,0.0,Unplaced,2028
+1TJ22IS001,Aditi Patel,ISE,8.72,"C++, JavaScript, Java, Data Science",Yes,Infosys,5.12,Placed,2026
+1TJ21IS002,Chaitanya Agarwal,ISE,6.71,"Java, SQL, Python, JavaScript, HTML",Yes,None,0.0,Unplaced,2025
+1TJ22EC002,Varun Agarwal,ECE,7.4,"Machine Learning, C++, Python",No,TCS,4.89,Placed,2026
+1TJ21AI002,Aarav Iyer,AIML,7.9,"Python, HTML, JavaScript",Yes,None,0.0,Unplaced,2025
+1TJ24ME001,Shreya Desai,ME,7.4,"Python, SQL, Data Science, HTML, C++",No,Accenture,6.02,Placed,2028
+1TJ22CS002,Mohan Iyer,CSE,7.34,"C++, Data Science",Yes,None,0.0,Unplaced,2026
+1TJ22IS002,Rakesh Singh,ISE,9.31,"C++, HTML, CSS, SQL",Yes,TCS,6.02,Placed,2026
+1TJ21ME002,Vikram Bhat,ME,8.06,"Data Science, Python, HTML, CSS",No,None,0.0,Unplaced,2025
+1TJ22ME002,Aman Gowda,ME,6.71,"Python, HTML, SQL, CSS",No,None,0.0,Unplaced,2026
+1TJ23EC004,Devika Bhat,ECE,6.79,"C++, HTML, SQL, CSS, Java",Yes,None,0.0,Unplaced,2027
+1TJ22EC003,Anirudh Agarwal,ECE,7.21,"Python, Machine Learning, SQL",Yes,Capgemini,5.97,Placed,2026
+1TJ24ME002,Pranav Singh,ME,7.36,"Data Science, Python",No,None,0.0,Unplaced,2028
+1TJ21IS003,Riya Singh,ISE,7.22,"JavaScript, C++, SQL, HTML",Yes,Bosch,7.92,Placed,2025
+1TJ24CS001,Aditya Das,CSE,7.2,"Data Science, HTML",No,None,0.0,Unplaced,2028
+1TJ24CS002,Ananya Khan,CSE,6.98,"Machine Learning, Java",Yes,None,0.0,Unplaced,2028
+1TJ21IS004,Aarav Sharma,ISE,8.44,"Java, C++, Python, Machine Learning, Data Science",Yes,Cognizant,5.69,Placed,2025
+1TJ21CS004,Sandeep Shetty,CSE,8.94,"Machine Learning, Java, CSS, C++",Yes,Microsoft,20.96,Placed,2025
+1TJ23CS002,Aarav Verma,CSE,7.53,"Python, Java, Data Science, SQL",Yes,Wipro,5.25,Placed,2027
+1TJ24CS003,Bhavna Kumar,CSE,6.25,"HTML, Data Science, Java",No,None,0.0,Unplaced,2028
+1TJ22AI001,Anjali Patel,AIML,7.72,"SQL, C++, Data Science",Yes,TCS,5.53,Placed,2026
+1TJ21AI003,Harish Joshi,AIML,9.49,"C++, Java, SQL, Machine Learning",Yes,Capgemini,6.52,Placed,2025
+1TJ22IS003,Vivek Kumar,ISE,9.01,"JavaScript, HTML, C++",No,Cognizant,5.52,Placed,2026
+1TJ21CS005,Varun Khan,CSE,8.0,"SQL, Java, C++, CSS, Python",Yes,Deloitte,8.77,Placed,2025
+1TJ23CS003,Rajesh Patel,CSE,5.1,"Machine Learning, C++",No,None,0.0,Unplaced,2027
+1TJ22EC004,Zoya Naik,ECE,7.27,"Java, Python, Machine Learning, CSS",Yes,Cognizant,6.3,Placed,2026
+1TJ22CS003,Shreya Menon,CSE,9.03,"JavaScript, Java, Data Science",Yes,TCS,5.7,Placed,2026
+1TJ23IS001,Kiran Gowda,ISE,6.9,"C++, CSS, HTML",Yes,None,0.0,Unplaced,2027
+1TJ22CS004,Rohit Kumar,CSE,8.28,"Machine Learning, JavaScript, Data Science",No,Deloitte,8.22,Placed,2026
+1TJ23IS002,Manish Kumar,ISE,7.58,"CSS, Java, SQL",No,Infosys,5.16,Placed,2027
+1TJ22AI002,Arjun Bhat,AIML,7.59,"C++, HTML, Data Science",Yes,None,0.0,Unplaced,2026
+1TJ23ME001,Rashmi Kulkarni,ME,7.07,"Python, CSS, SQL, HTML, Data Science",No,None,0.0,Unplaced,2027
+1TJ23AI002,Yash Gowda,AIML,7.25,"JavaScript, SQL, HTML",Yes,Microsoft,18.78,Placed,2027
+1TJ21EC002,Aditya Rao,ECE,6.75,"CSS, C++, SQL, Python",No,None,0.0,Unplaced,2025
+1TJ24EC001,Aarav Khan,ECE,6.13,"Python, HTML, Machine Learning",No,Accenture,5.79,Placed,2028
+1TJ22CS005,Akash Shetty,CSE,8.94,"Machine Learning, SQL, C++, HTML, Java",Yes,Amazon,17.85,Placed,2026
+1TJ22CS006,Kriti Gowda,CSE,8.31,"SQL, Java, JavaScript, Data Science",No,Wipro,4.87,Placed,2026
+1TJ23ME002,Gaurav Iyer,ME,8.93,"Python, SQL, CSS",Yes,Accenture,7.77,Placed,2027
+1TJ23EC005,Yash Kulkarni,ECE,7.27,"Machine Learning, Java, CSS, SQL",Yes,TCS,5.2,Placed,2027
+1TJ24CS004,Harshita Sharma,CSE,8.05,"Machine Learning, SQL, JavaScript",No,None,0.0,Unplaced,2028
+1TJ24IS004,Rajesh Das,ISE,7.24,"Python, CSS",Yes,None,0.0,Unplaced,2028
+1TJ22IS004,Nisha Reddy,ISE,5.51,"Python, Java",Yes,TCS,4.92,Placed,2026
+1TJ21AI004,Siddharth Patel,AIML,7.6,"Machine Learning, Data Science, SQL, Python, C++",Yes,None,0.0,Unplaced,2025
+1TJ23CS004,Rashmi Kulkarni,CSE,6.16,"Machine Learning, C++, SQL",Yes,Accenture,6.41,Placed,2027
+1TJ22CS007,Devika Naik,CSE,6.57,"Java, Python, Data Science, SQL, C++",Yes,Wipro,4.73,Placed,2026
+1TJ23IS003,Riya Shetty,ISE,7.74,"CSS, Java, Data Science, C++, SQL",No,None,0.0,Unplaced,2027
+1TJ23AI003,Varun Prasad,AIML,8.73,"JavaScript, C++, Machine Learning",No,TCS,4.69,Placed,2027
+1TJ22CS008,Harshita Menon,CSE,7.12,"CSS, C++",No,None,0.0,Unplaced,2026
+1TJ21IS005,Sahana Reddy,ISE,6.61,"Machine Learning, Python, HTML, Java, C++",Yes,None,0.0,Unplaced,2025
+1TJ23IS004,Mohan Nair,ISE,6.94,"SQL, CSS, C++",No,Accenture,5.3,Placed,2027
+1TJ22ME003,Pranav Bhat,ME,6.32,"CSS, HTML, Data Science, SQL, Python",Yes,Capgemini,5.65,Placed,2026
+1TJ21AI005,Rakesh Mishra,AIML,7.27,"Machine Learning, HTML, JavaScript, Java, Python",No,Capgemini,5.99,Placed,2025
+1TJ23AI004,Aman Gowda,AIML,5.11,"Python, JavaScript, Data Science, Java, Machine Learning",No,None,0.0,Unplaced,2027
+1TJ23AI005,Omkar Naik,AIML,7.77,"C++, Data Science, HTML, SQL, Python",Yes,Accenture,6.35,Placed,2027
+1TJ23CS005,Aditya Iyer,CSE,8.28,"Machine Learning, Data Science, C++",Yes,Infosys,5.36,Placed,2027
+1TJ22AI003,Ananya Reddy,AIML,6.69,"Java, SQL",No,TCS,4.33,Placed,2026
+1TJ24EC002,Sahana Das,ECE,8.25,"C++, Python, SQL, Java",No,Deloitte,8.6,Placed,2028
+1TJ21IS006,Vikram Verma,ISE,7.35,"HTML, Data Science, SQL",No,None,0.0,Unplaced,2025
+1TJ24AI004,Aditi Mishra,AIML,9.16,"JavaScript, Python, Machine Learning, Data Science",No,Accenture,6.55,Placed,2028
+1TJ24EC003,Anirudh Desai,ECE,6.44,"Python, Machine Learning, HTML, Java, SQL",No,None,0.0,Unplaced,2028
+1TJ21AI006,John Reddy,AIML,8.08,"Machine Learning, C++, Python, Data Science, HTML",Yes,Wipro,5.18,Placed,2025
+1TJ23AI006,Vivek Hegde,AIML,5.1,"Java, SQL",No,None,0.0,Unplaced,2027
+1TJ22ME004,Nisha Verma,ME,8.65,"CSS, C++, Data Science, SQL",No,None,0.0,Unplaced,2026
+1TJ24CS005,Pranav Kulkarni,CSE,6.94,"Java, HTML, SQL",Yes,None,0.0,Unplaced,2028
+1TJ23AI007,Rohan Singh,AIML,7.26,"HTML, Data Science",No,Capgemini,5.55,Placed,2027
+1TJ22CS009,Manish Kulkarni,CSE,7.36,"C++, Data Science, SQL, CSS, JavaScript",No,None,0.0,Unplaced,2026
+1TJ24IS005,Ishaan Gupta,ISE,7.59,"JavaScript, Python, Data Science, CSS, C++",Yes,TCS,5.15,Placed,2028
+1TJ24EC004,Kavya Mishra,ECE,6.38,"Python, SQL",Yes,None,0.0,Unplaced,2028
+1TJ21ME003,Vivek Desai,ME,5.35,"C++, HTML, Data Science, SQL",No,None,0.0,Unplaced,2025
+1TJ22CS010,Pranav Shetty,CSE,8.59,"Data Science, Machine Learning, C++, JavaScript, SQL",Yes,TCS,6.46,Placed,2026
+1TJ24ME003,Vidya Prasad,ME,6.17,"SQL, Python",No,None,0.0,Unplaced,2028
+1TJ22AI004,Sagar Singh,AIML,7.5,"JavaScript, Machine Learning, Python, SQL",Yes,Cognizant,5.53,Placed,2026
+1TJ21EC003,Anirudh Menon,ECE,5.84,"SQL, HTML, Machine Learning, C++, Python",Yes,None,0.0,Unplaced,2025
+1TJ24AI005,Arjun Rao,AIML,6.32,"Machine Learning, SQL, C++, JavaScript",No,None,0.0,Unplaced,2028
+1TJ24ME004,Aditya Kumar,ME,8.85,"C++, SQL, Python",No,None,0.0,Unplaced,2028
+1TJ24AI006,Yash Shetty,AIML,6.9,"Data Science, Java, JavaScript, SQL, Python",Yes,None,0.0,Unplaced,2028
+1TJ21CS006,Harish Kumar,CSE,6.71,"SQL, Machine Learning",Yes,Wipro,5.1,Placed,2025
+1TJ21CS007,Aarav Verma,CSE,6.8,"Machine Learning, Python, SQL, CSS, C++",No,None,0.0,Unplaced,2025
+1TJ23IS005,Riya Singh,ISE,5.45,"Data Science, Python, Java, SQL",Yes,None,0.0,Unplaced,2027
+1TJ24AI007,Darshan Khan,AIML,7.12,"Data Science, JavaScript",Yes,None,0.0,Unplaced,2028
+1TJ21ME004,Pranav Rao,ME,7.0,"HTML, Data Science, SQL",Yes,Infosys,5.12,Placed,2025
+1TJ22IS005,Rohit Kulkarni,ISE,7.57,"HTML, JavaScript, SQL, Java",No,None,0.0,Unplaced,2026
+1TJ21IS007,John Sharma,ISE,6.34,"Java, Machine Learning, JavaScript, Python, SQL",No,None,0.0,Unplaced,2025
+1TJ23CS006,Rahul Sharma,CSE,6.64,"SQL, Java",Yes,Cognizant,5.26,Placed,2027
+1TJ21AI007,Nandini Iyer,AIML,7.93,"JavaScript, HTML, Python, Machine Learning",Yes,Infosys,5.72,Placed,2025
+1TJ24EC005,Darshan Shetty,ECE,8.09,"SQL, Machine Learning, Java, CSS",Yes,Microsoft,20.2,Placed,2028
+1TJ24IS006,Vivek Menon,ISE,7.96,"SQL, Java, Python, C++",Yes,TCS,5.52,Placed,2028
+1TJ23AI008,Anjali Menon,AIML,5.93,"Data Science, SQL, C++, Java, JavaScript",Yes,TCS,5.01,Placed,2027
+1TJ21CS008,Mohan Gowda,CSE,7.74,"Machine Learning, C++, Data Science, HTML, JavaScript",Yes,Amazon,17.52,Placed,2025
+1TJ23ME003,Omkar Prasad,ME,6.78,"HTML, Python",No,None,0.0,Unplaced,2027
+1TJ23EC006,Chaitanya Singh,ECE,7.41,"Machine Learning, SQL, Java, Python, CSS",No,None,0.0,Unplaced,2027
+1TJ24IS007,Ishaan Verma,ISE,7.02,"CSS, Machine Learning, SQL, Python, C++",Yes,Wipro,5.41,Placed,2028
+1TJ22IS006,Vidya Iyer,ISE,7.32,"C++, SQL, Machine Learning, Python, HTML",Yes,Capgemini,5.52,Placed,2026
+1TJ22IS007,Sameer Mishra,ISE,7.87,"HTML, Java, JavaScript, Python",Yes,None,0.0,Unplaced,2026
+1TJ24AI008,Kavya Prasad,AIML,8.1,"C++, SQL, Python, HTML, Machine Learning",Yes,TCS,6.17,Placed,2028
+1TJ24CS006,Sneha Mishra,CSE,7.98,"Java, JavaScript, Data Science, SQL, HTML",No,Amazon,16.32,Placed,2028
+1TJ22CS011,Chaitanya Prasad,CSE,8.91,"Machine Learning, Data Science, CSS",No,Cognizant,5.67,Placed,2026
+1TJ24IS008,Riya Rao,ISE,8.81,"JavaScript, SQL, Python, Java, C++",Yes,Microsoft,21.6,Placed,2028
+1TJ21CS009,Sneha Nair,CSE,9.42,"Data Science, Java, Python, SQL",Yes,TCS,6.29,Placed,2025
+1TJ23ME004,Nandini Hegde,ME,7.84,"HTML, Data Science, SQL, Python",No,Accenture,6.92,Placed,2027
+1TJ24AI009,Anirudh Kumar,AIML,8.02,"Java, SQL, Machine Learning",Yes,Infosys,5.82,Placed,2028
+1TJ21CS010,Rahul Bhat,CSE,7.88,"SQL, Data Science, JavaScript, C++",Yes,Wipro,4.92,Placed,2025
+1TJ21IS008,Pooja Prasad,ISE,9.09,"Python, C++, CSS",No,None,0.0,Unplaced,2025
+1TJ23AI009,Manish Nair,AIML,7.74,"Java, HTML, Data Science, SQL, JavaScript",Yes,Capgemini,6.15,Placed,2027
+1TJ23CS007,Jhanvi Reddy,CSE,8.72,"Data Science, C++, Python",Yes,None,0.0,Unplaced,2027
+1TJ21CS011,Rohit Menon,CSE,8.19,"Machine Learning, CSS, Java",No,Accenture,5.77,Placed,2025
+1TJ22AI005,Kabir Reddy,AIML,7.06,"SQL, JavaScript",No,None,0.0,Unplaced,2026
+1TJ22EC005,Ali Gupta,ECE,6.76,"Python, Java, SQL, CSS, HTML",Yes,Infosys,5.0,Placed,2026
+1TJ22AI006,Tanvi Rao,AIML,7.85,"Java, JavaScript, HTML, C++",No,None,0.0,Unplaced,2026
+1TJ24ME005,Meera Iyer,ME,8.49,"SQL, HTML, CSS, Data Science",Yes,TCS,6.02,Placed,2028
+1TJ24EC006,Rajesh Khan,ECE,7.1,"Python, Java",Yes,None,0.0,Unplaced,2028
+1TJ23AI010,Karthik Bhat,AIML,8.03,"Python, HTML, Data Science",Yes,Capgemini,5.64,Placed,2027
+1TJ24CS007,Yash Kulkarni,CSE,7.28,"Machine Learning, Java, C++",Yes,None,0.0,Unplaced,2028
+1TJ22AI007,Rakesh Prasad,AIML,7.67,"Java, Data Science, JavaScript, Machine Learning",No,Wipro,5.27,Placed,2026
+1TJ21CS012,Tanvi Kumar,CSE,8.17,"CSS, SQL, Java",Yes,Accenture,6.83,Placed,2025
+1TJ23ME005,Karthik Gowda,ME,7.71,"SQL, Data Science, C++, CSS, Python",Yes,TCS,5.17,Placed,2027
+1TJ22AI008,Chaitanya Agarwal,AIML,7.44,"Machine Learning, Python, HTML, SQL",No,Deloitte,8.01,Placed,2026
+1TJ21CS013,Farhan Mishra,CSE,8.37,"Data Science, Machine Learning, Java, Python",Yes,TCS,6.03,Placed,2025
+1TJ21EC004,Anirudh Mishra,ECE,8.38,"Machine Learning, Java, CSS, Python, C++",No,Accenture,6.49,Placed,2025
+1TJ22IS008,Kriti Agarwal,ISE,7.17,"Data Science, HTML, Java, C++, Machine Learning",Yes,None,0.0,Unplaced,2026
+1TJ24ME006,Karthik Iyer,ME,7.25,"Python, SQL",No,None,0.0,Unplaced,2028
+1TJ24AI010,Zoya Bhat,AIML,6.13,"Data Science, Java, C++",No,None,0.0,Unplaced,2028
+1TJ21EC005,Lakshmi Rao,ECE,6.38,"C++, SQL, Machine Learning, Java",No,None,0.0,Unplaced,2025
+1TJ23CS008,Meera Kumar,CSE,6.34,"Data Science, Java, JavaScript",No,None,0.0,Unplaced,2027
+1TJ22CS012,Kavya Sharma,CSE,6.58,"CSS, JavaScript",No,None,0.0,Unplaced,2026
+1TJ23AI011,Priya Joshi,AIML,7.49,"Data Science, C++",No,Microsoft,18.84,Placed,2027
+1TJ22ME005,Sanjana Nair,ME,6.08,"Python, Data Science",Yes,Infosys,5.11,Placed,2026
+1TJ24IS009,Anirudh Sharma,ISE,7.56,"HTML, Data Science, JavaScript, SQL",Yes,Infosys,5.57,Placed,2028
+1TJ21AI008,Sagar Rao,AIML,8.13,"JavaScript, Python, Java, Data Science, Machine Learning",Yes,Bosch,8.01,Placed,2025
+1TJ22IS009,Rakesh Iyer,ISE,9.27,"CSS, Java, Data Science, HTML",Yes,Wipro,5.3,Placed,2026
+1TJ22CS013,Ishaan Gupta,CSE,9.95,"JavaScript, Machine Learning, HTML, Data Science, C++",Yes,Capgemini,7.03,Placed,2026
+1TJ23CS009,Shreya Shetty,CSE,6.72,"JavaScript, Data Science, SQL",Yes,Infosys,4.64,Placed,2027
+1TJ22CS014,John Mishra,CSE,5.89,"Java, Data Science",Yes,Wipro,4.48,Placed,2026
+1TJ22IS010,Omkar Kulkarni,ISE,5.83,"JavaScript, Data Science, C++, Machine Learning, Java",No,None,0.0,Unplaced,2026
+1TJ22CS015,Priya Desai,CSE,8.28,"HTML, Machine Learning, Data Science",No,Accenture,6.76,Placed,2026
+1TJ22AI009,Nandini Rao,AIML,6.82,"JavaScript, Machine Learning, Data Science, SQL, C++",No,None,0.0,Unplaced,2026
+1TJ22IS011,Rakesh Gowda,ISE,6.79,"Java, C++, JavaScript, Data Science",Yes,Infosys,4.88,Placed,2026
+1TJ23CS010,Anjali Das,CSE,8.29,"JavaScript, Python, Machine Learning",Yes,Wipro,5.21,Placed,2027
+1TJ21AI009,Kriti Agarwal,AIML,7.93,"JavaScript, C++, Machine Learning, Java",Yes,Wipro,5.59,Placed,2025
+1TJ22IS012,Bhavna Naik,ISE,9.0,"Python, SQL, Data Science, HTML",Yes,Capgemini,6.79,Placed,2026
+1TJ23EC007,Aditya Patel,ECE,6.61,"C++, Python, Java, SQL",No,Capgemini,5.71,Placed,2027
+1TJ24CS008,Devika Kumar,CSE,8.24,"Python, Machine Learning, Data Science",No,None,0.0,Unplaced,2028
+1TJ23ME006,Sameer Verma,ME,5.1,"SQL, HTML, Python, CSS, Data Science",No,None,0.0,Unplaced,2027
+1TJ23AI012,Pranav Desai,AIML,7.1,"Data Science, Machine Learning, C++",No,None,0.0,Unplaced,2027
+1TJ21EC006,Vikram Khan,ECE,7.32,"HTML, Machine Learning, Python, C++, Java",No,None,0.0,Unplaced,2025
+1TJ22CS016,Devika Mishra,CSE,7.88,"Machine Learning, JavaScript, SQL, Data Science, C++",Yes,Deloitte,9.04,Placed,2026
+1TJ21CS014,Bhavna Shetty,CSE,8.11,"SQL, JavaScript, C++, Python",Yes,TCS,5.86,Placed,2025
+1TJ21CS015,Anjali Gupta,CSE,8.11,"Machine Learning, SQL, JavaScript",Yes,Infosys,5.42,Placed,2025
+1TJ22AI010,Rohit Patel,AIML,8.02,"C++, Java, Data Science",No,None,0.0,Unplaced,2026
+1TJ24IS010,Aditi Prasad,ISE,7.22,"HTML, Java, SQL, Machine Learning, Python",Yes,Deloitte,8.58,Placed,2028
+1TJ24AI011,Gaurav Singh,AIML,7.64,"SQL, Python, HTML, JavaScript, Data Science",No,Deloitte,8.3,Placed,2028
+1TJ24AI012,Farhan Khan,AIML,7.2,"Machine Learning, Data Science, Python",No,None,0.0,Unplaced,2028
+1TJ23CS011,Lakshmi Nair,CSE,6.71,"SQL, CSS, JavaScript, Data Science",Yes,Infosys,5.46,Placed,2027
+1TJ21AI010,Jhanvi Desai,AIML,8.75,"Java, Python, JavaScript, HTML",Yes,Deloitte,9.51,Placed,2025
+1TJ22ME006,Nandini Reddy,ME,7.71,"HTML, Python, Data Science, C++, SQL",Yes,TCS,4.98,Placed,2026
+1TJ21AI011,Bhavna Das,AIML,7.7,"Data Science, Python, Machine Learning, JavaScript",Yes,None,0.0,Unplaced,2025
+1TJ23ME007,Sandeep Kumar,ME,6.75,"Data Science, SQL",No,None,0.0,Unplaced,2027
+1TJ22EC006,Sagar Verma,ECE,5.63,"CSS, C++, HTML, Machine Learning, Java",No,None,0.0,Unplaced,2026
+1TJ22CS017,Yash Menon,CSE,8.12,"SQL, Data Science, C++, Machine Learning",Yes,TCS,5.68,Placed,2026
+1TJ22AI011,Divya Iyer,AIML,7.83,"C++, SQL, JavaScript, Machine Learning",Yes,None,0.0,Unplaced,2026
+1TJ24EC007,Pallavi Khan,ECE,7.02,"CSS, Java, Python, Machine Learning",No,Wipro,4.78,Placed,2028
+1TJ23CS012,Aryan Nair,CSE,7.3,"C++, HTML, Python, Data Science, Java",No,Wipro,4.84,Placed,2027
+1TJ21AI012,Riya Patel,AIML,8.89,"Python, HTML, Data Science, SQL, C++",Yes,TCS,6.4,Placed,2025
+1TJ23CS013,Vidya Bhat,CSE,8.22,"SQL, HTML, Python",Yes,None,0.0,Unplaced,2027
+1TJ24EC008,Meera Reddy,ECE,6.9,"SQL, C++, Python, Java, Machine Learning",Yes,TCS,5.48,Placed,2028
+1TJ22EC007,Nikhil Kulkarni,ECE,8.38,"Machine Learning, CSS, C++, SQL",Yes,Microsoft,19.94,Placed,2026
+1TJ23CS014,Aditi Reddy,CSE,7.66,"Machine Learning, HTML, CSS",Yes,None,0.0,Unplaced,2027
+1TJ21ME005,Rohan Patel,ME,7.9,"HTML, SQL, Python, Data Science",No,Infosys,5.31,Placed,2025
+1TJ21EC007,Farhan Joshi,ECE,8.52,"SQL, C++, CSS, Python",No,Capgemini,6.2,Placed,2025
+1TJ22EC008,Pranav Rao,ECE,8.33,"Java, SQL, Machine Learning, CSS",Yes,Accenture,6.62,Placed,2026
+1TJ22AI012,Farhan Nair,AIML,7.45,"Python, Data Science, SQL, HTML",Yes,Infosys,5.31,Placed,2026
+1TJ23IS006,Varun Reddy,ISE,8.7,"JavaScript, Data Science, C++, SQL",Yes,Infosys,5.22,Placed,2027
+1TJ23CS015,Vikram Kulkarni,CSE,8.76,"Machine Learning, Python, C++, JavaScript, SQL",Yes,Wipro,5.46,Placed,2027
+1TJ21ME006,Sneha Desai,ME,7.62,"Data Science, HTML, CSS, C++, SQL",Yes,Accenture,6.61,Placed,2025
+1TJ22AI013,Sahana Kulkarni,AIML,5.39,"C++, Python, Java, JavaScript, Machine Learning",Yes,Infosys,4.52,Placed,2026
+1TJ24EC009,Sneha Kulkarni,ECE,8.35,"Java, CSS, SQL",Yes,Wipro,5.62,Placed,2028
+1TJ21CS016,Mohan Patel,CSE,8.36,"Machine Learning, Data Science, Java",Yes,TCS,5.55,Placed,2025
+1TJ23ME008,Sameer Das,ME,7.02,"SQL, Python, C++, Data Science, HTML",No,Cognizant,4.75,Placed,2027
+1TJ23ME009,Ananya Verma,ME,6.69,"Data Science, CSS, HTML",No,None,0.0,Unplaced,2027
+1TJ24EC010,Sagar Verma,ECE,7.99,"CSS, Machine Learning, Python, Java",Yes,Wipro,4.78,Placed,2028
+1TJ23AI013,Sagar Bhat,AIML,7.23,"JavaScript, C++",No,None,0.0,Unplaced,2027
+1TJ21IS009,Rahul Patel,ISE,7.31,"Data Science, Python, CSS",No,Capgemini,5.68,Placed,2025
+1TJ23IS007,Gaurav Iyer,ISE,8.24,"HTML, SQL, Python",No,Infosys,4.76,Placed,2027
+1TJ23ME010,Rohan Prasad,ME,5.9,"Data Science, SQL",Yes,None,0.0,Unplaced,2027
+1TJ21EC008,Vidya Bhat,ECE,6.42,"Machine Learning, SQL",Yes,None,0.0,Unplaced,2025
+1TJ24CS009,Akash Shetty,CSE,7.29,"Data Science, Machine Learning, C++",No,Amazon,17.16,Placed,2028
+1TJ23IS008,Suresh Singh,ISE,7.08,"Java, C++, SQL",Yes,TCS,4.82,Placed,2027
+1TJ22IS013,Ananya Mishra,ISE,7.21,"Machine Learning, C++, CSS, JavaScript",Yes,Capgemini,5.18,Placed,2026
+1TJ23ME011,Bhavna Mishra,ME,7.32,"SQL, C++, HTML, Data Science, Python",Yes,TCS,5.49,Placed,2027
+1TJ23IS009,Mohan Mishra,ISE,7.13,"Python, SQL, JavaScript, CSS, C++",No,None,0.0,Unplaced,2027
+1TJ23IS010,Harshita Menon,ISE,7.08,"Machine Learning, Python, HTML",Yes,None,0.0,Unplaced,2027
+1TJ23EC008,Rahul Reddy,ECE,7.15,"Python, Machine Learning, C++, SQL",No,Infosys,4.67,Placed,2027
+1TJ21AI013,Chaitanya Gupta,AIML,8.17,"Java, Python, Data Science, HTML",No,Accenture,7.03,Placed,2025
+1TJ22ME007,Tanvi Khan,ME,8.1,"Python, HTML, C++, SQL, Data Science",No,None,0.0,Unplaced,2026
+1TJ24IS011,Aman Kulkarni,ISE,5.66,"C++, Machine Learning, Data Science",Yes,None,0.0,Unplaced,2028
+1TJ23ME012,Sneha Reddy,ME,7.77,"C++, Python, SQL, Data Science",Yes,Accenture,6.77,Placed,2027
+1TJ21AI014,Devika Agarwal,AIML,6.71,"C++, JavaScript, Data Science, Java, SQL",No,None,0.0,Unplaced,2025
+1TJ24EC011,Sagar Nair,ECE,8.03,"Java, Machine Learning, SQL, C++",No,Deloitte,8.22,Placed,2028
+1TJ22AI014,Bhavna Singh,AIML,6.71,"C++, SQL, Data Science, Java",No,None,0.0,Unplaced,2026
+1TJ24AI013,Ali Shetty,AIML,7.0,"JavaScript, Machine Learning, C++, Data Science",No,None,0.0,Unplaced,2028
+1TJ23CS016,Aryan Kulkarni,CSE,7.74,"Data Science, Java, CSS, Python",No,Deloitte,8.52,Placed,2027
+1TJ22IS014,Kabir Gowda,ISE,6.74,"Machine Learning, Java, CSS, SQL, Python",Yes,None,0.0,Unplaced,2026
+1TJ23CS017,Nandini Prasad,CSE,7.9,"Machine Learning, SQL, Java, CSS",Yes,Infosys,5.24,Placed,2027
+1TJ21ME007,Mohan Shetty,ME,8.01,"C++, SQL, Python",Yes,Capgemini,6.11,Placed,2025
+1TJ24CS010,Nikhil Nair,CSE,7.44,"Java, JavaScript, Python",Yes,Capgemini,6.39,Placed,2028
+1TJ24CS011,Sameer Menon,CSE,8.98,"CSS, JavaScript, HTML, Data Science, Python",Yes,Infosys,6.08,Placed,2028
+1TJ23AI014,Akash Khan,AIML,5.1,"JavaScript, Python, Java",Yes,None,0.0,Unplaced,2027
+1TJ23IS011,Sandeep Patel,ISE,7.8,"Python, CSS, SQL",Yes,Capgemini,6.18,Placed,2027
+1TJ24IS012,Lakshmi Menon,ISE,9.4,"Machine Learning, C++, HTML, CSS",Yes,Cognizant,6.41,Placed,2028
+1TJ23ME013,Rohit Bhat,ME,7.97,"C++, CSS, Python",Yes,Infosys,5.53,Placed,2027
+1TJ21EC009,Kriti Sharma,ECE,5.81,"SQL, Machine Learning, HTML, C++, CSS",Yes,None,0.0,Unplaced,2025
+1TJ22EC009,Pooja Rao,ECE,6.69,"Python, Java",No,None,0.0,Unplaced,2026
+1TJ23EC009,Jhanvi Hegde,ECE,7.19,"C++, CSS, SQL, Python",Yes,Wipro,4.67,Placed,2027
+1TJ24CS012,John Gowda,CSE,7.6,"Machine Learning, C++, Data Science, JavaScript",Yes,Capgemini,5.97,Placed,2028
+1TJ23AI015,Darshan Joshi,AIML,7.04,"Data Science, C++, HTML, Python, SQL",Yes,TCS,4.88,Placed,2027
+1TJ22CS018,Anirudh Reddy,CSE,7.14,"Java, Python, JavaScript",Yes,Wipro,4.74,Placed,2026
+1TJ24CS013,Karthik Patel,CSE,7.66,"HTML, Data Science, Python, C++, JavaScript",Yes,Accenture,7.43,Placed,2028
+1TJ24CS014,Yash Singh,CSE,7.49,"Python, Data Science, JavaScript",No,None,0.0,Unplaced,2028
+1TJ23CS018,Arjun Shetty,CSE,8.58,"Machine Learning, Python, CSS, Data Science, Java",Yes,Infosys,5.72,Placed,2027
+1TJ23EC010,Devika Singh,ECE,6.32,"Python, Java, Machine Learning",No,None,0.0,Unplaced,2027
+1TJ22AI015,Riya Patel,AIML,5.85,"Machine Learning, JavaScript",Yes,TCS,4.8,Placed,2026
+1TJ24AI014,Zoya Sharma,AIML,7.65,"JavaScript, Machine Learning, HTML, SQL, Data Science",Yes,Infosys,5.14,Placed,2028
+1TJ24ME007,Rahul Prasad,ME,6.2,"HTML, C++",No,None,0.0,Unplaced,2028
+1TJ21IS010,Divya Kulkarni,ISE,7.26,"Machine Learning, HTML, C++",Yes,None,0.0,Unplaced,2025
+1TJ23EC011,Pranav Das,ECE,5.23,"Java, C++, Python, CSS",Yes,None,0.0,Unplaced,2027
+1TJ24IS013,Ananya Naik,ISE,8.5,"HTML, JavaScript, CSS, Java, Machine Learning",Yes,Bosch,8.26,Placed,2028
+1TJ23CS019,Ali Patel,CSE,7.27,"Python, Machine Learning, C++, Data Science",No,None,0.0,Unplaced,2027
+1TJ22EC010,Anirudh Das,ECE,8.46,"SQL, Python, CSS, Java, Machine Learning",Yes,Infosys,5.37,Placed,2026
+1TJ23EC012,Priya Menon,ECE,7.64,"Python, Machine Learning, HTML, C++",Yes,Wipro,4.9,Placed,2027
+1TJ24ME008,Divya Gupta,ME,6.6,"Data Science, C++, Python",No,None,0.0,Unplaced,2028
+1TJ23EC013,Sneha Singh,ECE,8.7,"Python, Java, SQL, Machine Learning, HTML",Yes,Accenture,6.9,Placed,2027
+1TJ22EC011,Darshan Joshi,ECE,8.54,"CSS, Machine Learning, Python",No,Wipro,4.62,Placed,2026
+1TJ21CS017,Devika Hegde,CSE,7.25,"Java, SQL, JavaScript, Data Science",No,None,0.0,Unplaced,2025
+1TJ24ME009,Harshita Menon,ME,8.78,"Python, SQL, C++, Data Science, HTML",Yes,None,0.0,Unplaced,2028
+1TJ23EC014,Akash Shetty,ECE,6.18,"Machine Learning, SQL, Python",No,None,0.0,Unplaced,2027
+1TJ22IS015,Bhavna Singh,ISE,6.8,"SQL, Java, JavaScript, CSS",No,Infosys,4.68,Placed,2026
+1TJ23CS020,Rohan Naik,CSE,7.23,"Python, CSS, Machine Learning, Java",No,None,0.0,Unplaced,2027
+1TJ22AI016,Ananya Bhat,AIML,9.62,"JavaScript, Java, SQL",Yes,TCS,5.53,Placed,2026
+1TJ22IS016,Sandeep Patel,ISE,7.21,"Python, Machine Learning",Yes,Microsoft,20.68,Placed,2026
+1TJ23CS021,Ali Verma,CSE,7.02,"Java, Python, HTML, Data Science",Yes,Capgemini,6.44,Placed,2027
+1TJ21IS011,Anjali Khan,ISE,8.65,"Machine Learning, SQL, JavaScript",Yes,Infosys,5.12,Placed,2025
+1TJ24EC012,Mohan Reddy,ECE,8.06,"C++, Java, HTML",Yes,Accenture,6.75,Placed,2028
+1TJ21CS018,Omkar Naik,CSE,7.61,"HTML, Data Science, SQL, Python, Java",No,TCS,5.38,Placed,2025
+1TJ23EC015,Varun Shetty,ECE,9.95,"SQL, Python, Machine Learning",Yes,Capgemini,6.3,Placed,2027
+1TJ23EC016,Lakshmi Nair,ECE,7.22,"Python, Java",No,Infosys,4.26,Placed,2027
+1TJ22ME008,Kriti Rao,ME,6.74,"HTML, Data Science, C++",No,None,0.0,Unplaced,2026
+1TJ22IS017,Gaurav Agarwal,ISE,7.69,"HTML, SQL, JavaScript",Yes,Cognizant,5.31,Placed,2026
+1TJ23AI016,Yash Nair,AIML,6.35,"Python, SQL",No,None,0.0,Unplaced,2027
+1TJ21CS019,Yash Mishra,CSE,6.53,"HTML, CSS, Machine Learning, SQL, Java",Yes,Wipro,4.43,Placed,2025
+1TJ21AI015,Vivek Reddy,AIML,7.69,"SQL, Python, Data Science",Yes,Wipro,5.11,Placed,2025
+1TJ24IS014,John Mishra,ISE,6.07,"Machine Learning, SQL",Yes,Microsoft,18.83,Placed,2028
+1TJ21CS020,Aditi Nair,CSE,9.08,"Data Science, JavaScript, HTML",Yes,Infosys,5.78,Placed,2025
+1TJ21CS021,Sameer Joshi,CSE,7.9,"Machine Learning, HTML, SQL, JavaScript, Java",Yes,None,0.0,Unplaced,2025
+1TJ21AI016,Riya Verma,AIML,9.21,"SQL, JavaScript, Data Science",Yes,Accenture,7.82,Placed,2025
+1TJ21CS022,Rashmi Kumar,CSE,7.35,"Machine Learning, SQL",No,Infosys,4.2,Placed,2025
+1TJ23AI017,Pallavi Joshi,AIML,7.27,"Java, Data Science, Machine Learning",Yes,Wipro,4.86,Placed,2027
+1TJ23AI018,Ishaan Hegde,AIML,7.91,"Python, JavaScript, Machine Learning",Yes,Accenture,6.23,Placed,2027
+1TJ22ME009,Tanvi Joshi,ME,8.28,"Data Science, HTML, Python, CSS, SQL",No,TCS,4.76,Placed,2026
+1TJ24EC013,Rahul Sharma,ECE,6.71,"Python, HTML, C++, Machine Learning, Java",No,None,0.0,Unplaced,2028
+1TJ24ME010,Ali Menon,ME,7.37,"Python, HTML, SQL, C++",No,None,0.0,Unplaced,2028
+1TJ23CS022,Ali Mishra,CSE,8.38,"SQL, HTML, Python",No,Infosys,5.31,Placed,2027
+1TJ24ME011,Sneha Gowda,ME,7.02,"C++, Python, HTML, SQL",No,Wipro,4.27,Placed,2028
+1TJ21CS023,Suresh Iyer,CSE,7.68,"Machine Learning, C++, HTML",Yes,Infosys,4.61,Placed,2025
+1TJ24ME012,Rakesh Joshi,ME,7.09,"CSS, SQL, Python, C++, Data Science",Yes,None,0.0,Unplaced,2028
+1TJ22IS018,Manish Joshi,ISE,6.01,"HTML, JavaScript, C++, Machine Learning",Yes,None,0.0,Unplaced,2026
+1TJ22IS019,Kriti Iyer,ISE,6.21,"Data Science, Java, JavaScript, HTML",No,Capgemini,5.21,Placed,2026
+1TJ24CS015,Deepak Gowda,CSE,7.71,"SQL, JavaScript, Python, HTML",Yes,Wipro,5.12,Placed,2028
+1TJ23EC017,Siddharth Singh,ECE,9.13,"Machine Learning, HTML, Java",No,Wipro,5.2,Placed,2027
+1TJ24IS015,Shreya Patel,ISE,7.69,"Python, Java, C++, JavaScript, SQL",Yes,Infosys,5.61,Placed,2028
+1TJ22EC012,Kiran Gowda,ECE,7.57,"Machine Learning, Java, Python, SQL",Yes,Accenture,7.65,Placed,2026
+1TJ24CS016,Lakshmi Khan,CSE,8.54,"C++, Machine Learning, JavaScript",Yes,None,0.0,Unplaced,2028
+1TJ23IS012,Nandini Kumar,ISE,7.67,"Java, Machine Learning, C++, JavaScript, Data Science",No,Cognizant,5.1,Placed,2027
+1TJ22AI017,Gaurav Joshi,AIML,7.88,"Java, Python, JavaScript, Data Science",No,None,0.0,Unplaced,2026
+1TJ24ME013,Divya Prasad,ME,8.92,"C++, Data Science, Python, CSS",No,None,0.0,Unplaced,2028
+1TJ24ME014,Devika Gupta,ME,7.77,"C++, Data Science, Python",Yes,TCS,5.07,Placed,2028
+1TJ23CS023,Mohan Menon,CSE,6.19,"HTML, CSS, SQL",No,None,0.0,Unplaced,2027
+1TJ24AI015,Mohan Bhat,AIML,7.33,"Java, C++",Yes,None,0.0,Unplaced,2028
+1TJ23IS013,Shreya Reddy,ISE,9.18,"CSS, JavaScript, Python",No,TCS,5.72,Placed,2027
+1TJ22IS020,Riya Sharma,ISE,8.2,"Data Science, SQL, JavaScript, Java",Yes,TCS,5.48,Placed,2026
+1TJ21AI017,Akash Mishra,AIML,8.4,"SQL, JavaScript, Python",Yes,Bosch,8.64,Placed,2025
+1TJ22IS021,Divya Gupta,ISE,9.6,"HTML, SQL, CSS, C++, Machine Learning",Yes,Capgemini,6.23,Placed,2026
+1TJ23CS024,Kabir Sharma,CSE,7.11,"Java, Python",Yes,Amazon,17.37,Placed,2027
+1TJ21AI018,Devika Bhat,AIML,9.04,"SQL, Data Science, Python",Yes,Accenture,7.85,Placed,2025
+1TJ23CS025,Sagar Prasad,CSE,6.98,"C++, CSS, SQL, Data Science",Yes,None,0.0,Unplaced,2027
+1TJ23ME014,Suresh Khan,ME,8.52,"Data Science, SQL, HTML, CSS",No,Cognizant,5.84,Placed,2027
+1TJ22ME010,Sandeep Desai,ME,7.26,"Data Science, HTML, Python, CSS",No,None,0.0,Unplaced,2026
+1TJ24EC014,Sameer Gupta,ECE,8.03,"Java, C++, HTML",Yes,Deloitte,8.39,Placed,2028
+1TJ21CS024,Siddharth Gowda,CSE,6.15,"JavaScript, SQL, C++, Data Science",No,None,0.0,Unplaced,2025
+1TJ22ME011,Karthik Patel,ME,6.36,"SQL, HTML, CSS",Yes,None,0.0,Unplaced,2026
+1TJ23ME015,Sameer Hegde,ME,7.76,"CSS, Python, Data Science, HTML, C++",Yes,Bosch,8.36,Placed,2027
+1TJ22CS019,Pranav Shetty,CSE,6.91,"Java, JavaScript",Yes,None,0.0,Unplaced,2026
+1TJ24IS016,Aditi Hegde,ISE,7.51,"Java, SQL, Python, JavaScript",Yes,Wipro,5.57,Placed,2028
+1TJ23EC018,Shreya Reddy,ECE,8.67,"SQL, HTML, Machine Learning, Java, Python",Yes,Capgemini,6.54,Placed,2027
+1TJ22AI018,Kiran Agarwal,AIML,6.03,"C++, SQL, Data Science, JavaScript, Python",Yes,None,0.0,Unplaced,2026
+1TJ23AI019,Sneha Hegde,AIML,7.18,"SQL, Java",No,None,0.0,Unplaced,2027
+1TJ22CS020,Vivek Kumar,CSE,7.94,"SQL, HTML, Java, Machine Learning",Yes,Capgemini,5.61,Placed,2026
+1TJ21AI019,Suresh Shetty,AIML,8.69,"C++, Machine Learning, SQL, Data Science",No,Infosys,4.73,Placed,2025
+1TJ22ME012,Harshita Nair,ME,9.04,"SQL, CSS, Data Science",Yes,Accenture,7.83,Placed,2026
+1TJ24CS017,Aman Khan,CSE,8.45,"HTML, JavaScript, Data Science, SQL",Yes,Accenture,6.59,Placed,2028
+1TJ21CS025,Arjun Gowda,CSE,7.15,"SQL, CSS, Machine Learning, Data Science, JavaScript",No,None,0.0,Unplaced,2025
+1TJ22IS022,Sanjana Khan,ISE,7.59,"HTML, CSS, SQL",Yes,Deloitte,8.29,Placed,2026
+1TJ21ME008,Harish Joshi,ME,7.62,"Python, Data Science, SQL, HTML",No,None,0.0,Unplaced,2025
+1TJ23CS026,Ali Kulkarni,CSE,5.43,"Python, Java, SQL",No,None,0.0,Unplaced,2027
+1TJ24CS018,Meera Joshi,CSE,6.56,"C++, SQL",No,None,0.0,Unplaced,2028
+1TJ23ME016,Anirudh Verma,ME,5.72,"Python, SQL",No,None,0.0,Unplaced,2027
+1TJ23CS027,Vikram Prasad,CSE,6.5,"JavaScript, Java, SQL",Yes,Deloitte,7.93,Placed,2027
+1TJ21IS012,Pallavi Verma,ISE,8.82,"JavaScript, CSS, Python, Data Science",Yes,Accenture,6.64,Placed,2025
+1TJ22CS021,Anjali Verma,CSE,9.35,"SQL, Python, C++, Java, JavaScript",No,TCS,5.27,Placed,2026
+1TJ22EC013,Vikram Khan,ECE,9.65,"Java, Python, SQL, Machine Learning",Yes,Wipro,5.71,Placed,2026
+1TJ22CS022,Bhavna Prasad,CSE,6.3,"Java, C++",Yes,None,0.0,Unplaced,2026
+1TJ24EC015,Kiran Hegde,ECE,7.55,"Java, SQL, HTML, C++",Yes,TCS,5.8,Placed,2028
+1TJ24AI016,Tanvi Das,AIML,7.6,"HTML, SQL, Machine Learning, Data Science",Yes,Capgemini,6.57,Placed,2028
+1TJ23IS014,Meera Gupta,ISE,8.89,"Machine Learning, JavaScript, C++",No,None,0.0,Unplaced,2027
+1TJ21EC010,Gaurav Gupta,ECE,5.86,"SQL, HTML, Machine Learning, Python",No,None,0.0,Unplaced,2025
+1TJ22IS023,Zoya Nair,ISE,7.96,"HTML, Java, JavaScript, SQL",Yes,Capgemini,5.9,Placed,2026
+1TJ24IS017,Rahul Joshi,ISE,6.99,"Java, Python, Data Science, C++",Yes,Infosys,4.94,Placed,2028
+1TJ23IS015,Ishaan Shetty,ISE,7.36,"HTML, SQL, Machine Learning, Python",Yes,Capgemini,6.46,Placed,2027
+1TJ22IS024,Rajesh Bhat,ISE,7.35,"Data Science, SQL, CSS, C++, JavaScript",No,None,0.0,Unplaced,2026
+1TJ24EC016,Karthik Menon,ECE,6.19,"Java, CSS",Yes,None,0.0,Unplaced,2028
+1TJ23EC019,Nandini Verma,ECE,7.18,"C++, Java, Machine Learning",No,None,0.0,Unplaced,2027
+1TJ22EC014,Aarav Kumar,ECE,7.18,"Python, C++, HTML, SQL",Yes,TCS,5.31,Placed,2026
+1TJ22AI019,Manish Gowda,AIML,7.56,"Python, SQL, Machine Learning, C++",No,None,0.0,Unplaced,2026
+1TJ23AI020,Aditya Rao,AIML,7.44,"SQL, HTML, Java",Yes,None,0.0,Unplaced,2027
+1TJ24AI017,Nikhil Reddy,AIML,8.7,"Java, JavaScript, Python, SQL",No,Bosch,8.17,Placed,2028
+1TJ21CS026,Aryan Verma,CSE,6.52,"JavaScript, Machine Learning, C++",Yes,None,0.0,Unplaced,2025
+1TJ24CS019,Rohan Shetty,CSE,9.41,"Machine Learning, Python, HTML",Yes,Deloitte,8.86,Placed,2028
+1TJ22CS023,Rohit Nair,CSE,6.88,"Python, JavaScript",Yes,Wipro,4.45,Placed,2026
+1TJ23ME017,Kriti Singh,ME,7.27,"Python, C++",Yes,None,0.0,Unplaced,2027
+1TJ21IS013,Vivek Desai,ISE,7.58,"Data Science, Python, Java, JavaScript, Machine Learning",No,Capgemini,6.1,Placed,2025
+1TJ22EC015,Aditya Singh,ECE,9.24,"Machine Learning, C++, Python, CSS",Yes,Infosys,5.26,Placed,2026
+1TJ24IS018,Rakesh Verma,ISE,8.08,"SQL, Machine Learning, Data Science, CSS",Yes,Accenture,7.42,Placed,2028
+1TJ23EC020,Vivek Kumar,ECE,6.51,"Machine Learning, Python, C++, SQL, Java",No,None,0.0,Unplaced,2027
+1TJ22CS024,Anjali Bhat,CSE,7.62,"Data Science, Java, HTML, Python, C++",No,Wipro,5.0,Placed,2026
+1TJ22AI020,Aryan Nair,AIML,7.95,"SQL, Java, HTML, Data Science",Yes,Infosys,5.42,Placed,2026
+1TJ24AI018,Aarav Hegde,AIML,7.94,"JavaScript, Python, C++",No,None,0.0,Unplaced,2028
+1TJ24EC017,Divya Mishra,ECE,8.89,"HTML, C++, Python, Java",Yes,Capgemini,6.7,Placed,2028
+1TJ21ME009,Rahul Naik,ME,6.44,"Python, C++",No,None,0.0,Unplaced,2025
+1TJ21EC011,Shreya Sharma,ECE,6.28,"CSS, Machine Learning",Yes,None,0.0,Unplaced,2025
+1TJ23ME018,Kriti Agarwal,ME,6.75,"Python, Data Science, CSS, SQL",Yes,None,0.0,Unplaced,2027
+1TJ22EC016,Rahul Mishra,ECE,7.63,"CSS, Python, Java, C++",No,None,0.0,Unplaced,2026
+1TJ21AI020,Karthik Kumar,AIML,6.44,"Java, Machine Learning",No,None,0.0,Unplaced,2025
+1TJ23CS028,Aryan Mishra,CSE,6.74,"Machine Learning, Data Science, C++",Yes,Wipro,4.88,Placed,2027
+1TJ24CS020,Divya Kumar,CSE,7.23,"Java, Machine Learning, CSS, Python",Yes,Accenture,6.81,Placed,2028
+1TJ22ME013,Kriti Iyer,ME,7.6,"Python, CSS, C++, HTML, SQL",Yes,Accenture,6.39,Placed,2026
+1TJ23CS029,Devika Rao,CSE,6.97,"Java, Python, C++, Data Science",Yes,None,0.0,Unplaced,2027
+1TJ23AI021,Bhavna Sharma,AIML,9.1,"Data Science, Python, JavaScript, HTML",Yes,Wipro,5.33,Placed,2027
+1TJ23IS016,Rohan Sharma,ISE,6.8,"CSS, HTML, SQL, Java",No,None,0.0,Unplaced,2027
+1TJ24CS021,Rahul Gowda,CSE,7.31,"Data Science, Java, Python",Yes,Microsoft,18.6,Placed,2028
+1TJ22ME014,Aditi Hegde,ME,8.05,"HTML, C++, Data Science",Yes,None,0.0,Unplaced,2026
+1TJ23AI022,Rahul Khan,AIML,6.39,"Data Science, JavaScript, Python, SQL, Java",No,None,0.0,Unplaced,2027
+1TJ21ME010,Aarav Kulkarni,ME,8.57,"Data Science, CSS, Python",Yes,Wipro,5.19,Placed,2025
+1TJ22CS025,Meera Agarwal,CSE,9.12,"C++, HTML, JavaScript, Data Science",Yes,Infosys,5.35,Placed,2026
+1TJ22AI021,Pranav Mishra,AIML,6.83,"Java, JavaScript, C++, SQL",Yes,None,0.0,Unplaced,2026
+1TJ23CS030,Kavya Shetty,CSE,6.33,"JavaScript, Python, HTML, Machine Learning, Java",No,None,0.0,Unplaced,2027
+1TJ21CS027,Kavya Prasad,CSE,6.32,"Data Science, Java, CSS, C++",Yes,Wipro,4.26,Placed,2025
+1TJ22IS025,Farhan Reddy,ISE,7.42,"Python, Data Science, Machine Learning, Java",No,Cognizant,5.06,Placed,2026
+1TJ23IS017,Darshan Sharma,ISE,7.06,"Machine Learning, Java, SQL, C++",No,Cognizant,4.75,Placed,2027
+1TJ21IS014,Harish Shetty,ISE,7.89,"Machine Learning, Data Science, HTML, JavaScript, C++",No,Accenture,6.63,Placed,2025
+1TJ21CS028,Anjali Prasad,CSE,6.79,"SQL, HTML, Data Science, CSS, Java",Yes,None,0.0,Unplaced,2025
+1TJ21CS029,Ishaan Patel,CSE,9.17,"CSS, JavaScript, C++, Java, HTML",Yes,Wipro,5.1,Placed,2025
+1TJ23ME019,Varun Das,ME,5.7,"C++, Python, SQL",No,None,0.0,Unplaced,2027
+1TJ22AI022,Siddharth Shetty,AIML,6.98,"Java, Machine Learning, Python, SQL",Yes,TCS,6.07,Placed,2026
+1TJ21ME011,Sagar Joshi,ME,5.59,"Python, SQL, Data Science, CSS",No,None,0.0,Unplaced,2025
+1TJ21IS015,Sandeep Kulkarni,ISE,7.99,"Python, HTML, JavaScript, C++, SQL",Yes,None,0.0,Unplaced,2025
+1TJ21AI021,Kriti Joshi,AIML,7.95,"Machine Learning, Python, Data Science",Yes,None,0.0,Unplaced,2025
+1TJ21ME012,Rajesh Iyer,ME,8.91,"SQL, C++, Data Science, CSS, Python",No,Capgemini,6.33,Placed,2025
+1TJ23AI023,Kavya Menon,AIML,8.87,"HTML, SQL, Data Science, Python, C++",Yes,Accenture,6.79,Placed,2027
+1TJ24AI019,Sahana Singh,AIML,8.48,"C++, Machine Learning, Data Science",No,Accenture,5.88,Placed,2028
+1TJ23AI024,Rohit Kulkarni,AIML,6.65,"JavaScript, Machine Learning, C++, Data Science, HTML",Yes,Infosys,5.45,Placed,2027
+1TJ23EC021,Ishaan Nair,ECE,7.31,"Python, CSS",No,None,0.0,Unplaced,2027
+1TJ21CS030,Nandini Gupta,CSE,5.98,"Java, JavaScript, SQL, Data Science, HTML",No,None,0.0,Unplaced,2025
+1TJ21ME013,Anirudh Das,ME,7.33,"Data Science, SQL, C++, HTML, Python",No,Capgemini,5.59,Placed,2025
+1TJ21AI022,Aditi Gupta,AIML,7.72,"Python, Data Science, Java, HTML",Yes,None,0.0,Unplaced,2025
+1TJ24IS019,Kiran Naik,ISE,6.9,"Java, Data Science, JavaScript, Python, SQL",No,None,0.0,Unplaced,2028
+1TJ21AI023,Zoya Nair,AIML,6.61,"SQL, Machine Learning, Python, JavaScript",No,None,0.0,Unplaced,2025
+1TJ23AI025,Sagar Gupta,AIML,7.93,"Java, SQL, HTML, Python",Yes,Accenture,6.98,Placed,2027
+1TJ23IS018,Kriti Kulkarni,ISE,8.34,"JavaScript, Java, Data Science, Machine Learning, HTML",Yes,Capgemini,6.67,Placed,2027
+1TJ24AI020,Kavya Das,AIML,7.8,"Machine Learning, JavaScript, SQL",Yes,Accenture,6.73,Placed,2028
+1TJ21AI024,Anirudh Hegde,AIML,7.5,"Java, JavaScript, Python",No,Amazon,16.06,Placed,2025
+1TJ21IS016,Chaitanya Desai,ISE,7.55,"SQL, Data Science, CSS",No,TCS,4.53,Placed,2025
+1TJ23AI026,Jhanvi Gupta,AIML,6.29,"SQL, C++",No,None,0.0,Unplaced,2027
+1TJ22EC017,Pallavi Das,ECE,7.64,"Java, SQL, Machine Learning, C++",Yes,Accenture,7.52,Placed,2026
+1TJ22CS026,Manish Gupta,CSE,7.42,"Java, JavaScript",No,None,0.0,Unplaced,2026
+1TJ23EC022,Manish Hegde,ECE,7.65,"HTML, Java, Machine Learning",No,Capgemini,5.03,Placed,2027
+1TJ22CS027,Aditya Menon,CSE,8.73,"Machine Learning, CSS, Data Science",Yes,Accenture,6.58,Placed,2026
+1TJ24AI021,Sanjana Hegde,AIML,7.21,"SQL, Java, Data Science",Yes,None,0.0,Unplaced,2028
+1TJ24IS020,Farhan Kulkarni,ISE,7.61,"Data Science, CSS, Java, C++, Python",Yes,Microsoft,19.89,Placed,2028
+1TJ23EC023,John Singh,ECE,7.12,"Python, CSS, Machine Learning, SQL, HTML",No,TCS,5.11,Placed,2027
+1TJ21CS031,Ali Singh,CSE,6.19,"SQL, C++, Python",Yes,None,0.0,Unplaced,2025
+1TJ21IS017,Aarav Nair,ISE,9.59,"JavaScript, Java, C++",Yes,Amazon,18.18,Placed,2025
+1TJ21AI025,Devika Joshi,AIML,6.82,"HTML, Python, JavaScript, C++",No,None,0.0,Unplaced,2025
+1TJ22IS026,Chaitanya Naik,ISE,8.54,"CSS, Java, C++",Yes,Infosys,5.23,Placed,2026
+1TJ23EC024,Shreya Shetty,ECE,7.19,"Python, CSS, SQL, HTML",Yes,Wipro,4.85,Placed,2027
+1TJ24ME015,Nikhil Kumar,ME,7.37,"HTML, SQL, C++, Python, CSS",No,None,0.0,Unplaced,2028
+1TJ23CS031,Harish Bhat,CSE,8.79,"Data Science, Machine Learning, Java, C++, SQL",No,Microsoft,18.75,Placed,2027
+1TJ21EC012,Chaitanya Hegde,ECE,8.35,"Java, Python, CSS, HTML, C++",Yes,Infosys,5.16,Placed,2025
+1TJ24CS022,Gaurav Kumar,CSE,9.44,"JavaScript, C++, SQL, CSS",Yes,None,0.0,Unplaced,2028
+1TJ23CS032,Farhan Singh,CSE,5.63,"Java, JavaScript",No,None,0.0,Unplaced,2027
+1TJ24CS023,Aman Menon,CSE,7.77,"C++, SQL, Machine Learning, Data Science, JavaScript",Yes,Wipro,5.54,Placed,2028
+1TJ23ME020,Vidya Agarwal,ME,7.54,"Data Science, SQL, Python",Yes,Accenture,7.26,Placed,2027
+1TJ23CS033,Sagar Mishra,CSE,7.11,"HTML, Machine Learning",Yes,Accenture,6.51,Placed,2027
+1TJ22AI023,Vidya Kulkarni,AIML,8.06,"SQL, Machine Learning, HTML, Data Science",Yes,TCS,5.63,Placed,2026
+1TJ23ME021,Nandini Verma,ME,6.95,"HTML, C++, Data Science",Yes,Capgemini,6.04,Placed,2027
+1TJ24IS021,Shreya Mishra,ISE,8.43,"JavaScript, Java, Python",Yes,TCS,5.89,Placed,2028
+1TJ22AI024,Yash Prasad,AIML,6.58,"Java, Data Science, Python, SQL, JavaScript",Yes,Capgemini,5.42,Placed,2026
+1TJ21CS032,Kavya Rao,CSE,7.68,"JavaScript, HTML, SQL",Yes,Capgemini,5.37,Placed,2025
+1TJ21ME014,Rohan Kumar,ME,7.69,"CSS, Python, Data Science, SQL, HTML",Yes,TCS,5.15,Placed,2025
+1TJ22CS028,Pooja Iyer,CSE,7.74,"Data Science, Python, JavaScript",Yes,Amazon,19.34,Placed,2026
+1TJ22AI025,Devika Menon,AIML,8.13,"Python, C++, Machine Learning",Yes,Accenture,6.34,Placed,2026
+1TJ21CS033,Anirudh Patel,CSE,7.29,"SQL, Machine Learning",No,None,0.0,Unplaced,2025
+1TJ21CS034,Riya Gupta,CSE,8.41,"C++, JavaScript, HTML, Java, Python",Yes,Accenture,6.48,Placed,2025
+1TJ24CS024,Gaurav Gupta,CSE,7.66,"SQL, Java, HTML, JavaScript, Python",Yes,None,0.0,Unplaced,2028
+1TJ21AI026,Rohan Joshi,AIML,6.05,"HTML, JavaScript",No,None,0.0,Unplaced,2025
+1TJ22EC018,Meera Prasad,ECE,8.64,"Python, CSS, Machine Learning, SQL, Java",No,Infosys,5.5,Placed,2026
+1TJ22IS027,Mohan Bhat,ISE,6.61,"Data Science, HTML, Machine Learning, Java",Yes,Infosys,5.08,Placed,2026
+1TJ23IS019,Sneha Kumar,ISE,7.57,"Machine Learning, SQL, Java, HTML",Yes,TCS,5.68,Placed,2027
+1TJ22AI026,Nikhil Sharma,AIML,7.96,"Python, C++, JavaScript, Machine Learning, Data Science",Yes,Bosch,8.0,Placed,2026
+1TJ24AI022,Ishaan Kulkarni,AIML,6.7,"Data Science, JavaScript, Java, C++",Yes,TCS,4.68,Placed,2028
+1TJ23ME022,Siddharth Joshi,ME,8.23,"HTML, C++, Data Science, CSS, SQL",No,None,0.0,Unplaced,2027
+1TJ23ME023,Rohit Joshi,ME,9.29,"HTML, Python, Data Science, CSS",No,None,0.0,Unplaced,2027
+1TJ24AI023,Aditya Agarwal,AIML,8.65,"Python, C++, Java, Data Science",Yes,TCS,6.25,Placed,2028
+1TJ23CS034,Zoya Das,CSE,6.47,"Machine Learning, Python, Java, SQL, Data Science",Yes,TCS,6.02,Placed,2027
+1TJ22AI027,Pranav Menon,AIML,8.48,"Python, Java, Machine Learning, Data Science",Yes,Wipro,5.61,Placed,2026
+1TJ21AI027,Rashmi Mishra,AIML,8.51,"JavaScript, Data Science, Machine Learning",Yes,Wipro,4.88,Placed,2025
+1TJ21ME015,Aditya Iyer,ME,7.45,"Python, Data Science, HTML, CSS, SQL",No,None,0.0,Unplaced,2025
+1TJ23AI027,Sameer Joshi,AIML,8.93,"JavaScript, Machine Learning, HTML, Python",Yes,Bosch,8.61,Placed,2027
+1TJ22ME015,Devika Agarwal,ME,5.9,"Python, HTML, CSS, Data Science",No,None,0.0,Unplaced,2026
+1TJ23CS035,Kriti Gupta,CSE,9.25,"Python, CSS, Java",Yes,Deloitte,8.74,Placed,2027
+1TJ21IS018,John Hegde,ISE,7.02,"Data Science, Java, JavaScript, HTML, Machine Learning",No,Infosys,4.65,Placed,2025
+1TJ24AI024,Darshan Kulkarni,AIML,7.52,"SQL, Java, Data Science, Machine Learning, C++",Yes,None,0.0,Unplaced,2028
+1TJ24CS025,Harish Joshi,CSE,7.94,"JavaScript, Python, HTML, Data Science, SQL",Yes,Accenture,7.48,Placed,2028
+1TJ21IS019,Aryan Hegde,ISE,8.01,"Python, Machine Learning, Java, SQL",Yes,Accenture,6.75,Placed,2025
+1TJ23AI028,Akash Kulkarni,AIML,8.24,"HTML, JavaScript, Data Science",Yes,Accenture,6.67,Placed,2027
+1TJ23EC025,Chaitanya Gupta,ECE,8.45,"C++, Machine Learning, Java",Yes,Wipro,5.24,Placed,2027
+1TJ24AI025,Riya Bhat,AIML,8.23,"Python, Data Science, Machine Learning, Java, JavaScript",Yes,TCS,6.19,Placed,2028
+1TJ24CS026,Gaurav Kulkarni,CSE,6.22,"Data Science, Java, HTML",Yes,Infosys,5.2,Placed,2028
+1TJ21CS035,Rakesh Kumar,CSE,6.39,"Data Science, CSS",Yes,None,0.0,Unplaced,2025
+1TJ23EC026,Anjali Desai,ECE,7.16,"HTML, Machine Learning, Java",No,None,0.0,Unplaced,2027
+1TJ23IS020,Kavya Gupta,ISE,8.5,"HTML, CSS, Machine Learning, JavaScript",Yes,Wipro,5.24,Placed,2027
+1TJ24CS027,Aarav Gupta,CSE,8.1,"Python, HTML, SQL, CSS, Machine Learning",Yes,Capgemini,6.33,Placed,2028
+1TJ22CS029,Aman Khan,CSE,9.46,"C++, HTML, Python, CSS",Yes,Deloitte,8.54,Placed,2026
+1TJ22AI028,Kriti Gowda,AIML,7.18,"Python, Java",Yes,Capgemini,5.21,Placed,2026
+1TJ22IS028,Anirudh Agarwal,ISE,8.03,"Java, HTML, Python",Yes,Infosys,5.66,Placed,2026
+1TJ23AI029,Pranav Nair,AIML,8.29,"HTML, JavaScript, Python, Java",Yes,Infosys,5.48,Placed,2027
+1TJ21CS036,Zoya Shetty,CSE,7.61,"Machine Learning, HTML, SQL, JavaScript",No,None,0.0,Unplaced,2025
+1TJ21ME016,Rajesh Prasad,ME,7.29,"Data Science, SQL, Python, HTML",Yes,Infosys,4.76,Placed,2025
+1TJ24CS028,Ananya Das,CSE,7.88,"Machine Learning, C++, Python",Yes,None,0.0,Unplaced,2028
+1TJ21EC013,Nikhil Iyer,ECE,8.62,"CSS, Java, SQL, Machine Learning, C++",Yes,Cognizant,6.19,Placed,2025
+1TJ23ME024,Rahul Patel,ME,7.72,"Python, CSS, C++",No,Bosch,7.37,Placed,2027
+1TJ23ME025,Zoya Prasad,ME,7.72,"C++, Data Science, CSS",Yes,None,0.0,Unplaced,2027
+1TJ24CS029,Varun Bhat,CSE,8.25,"CSS, HTML, Machine Learning",No,None,0.0,Unplaced,2028
+1TJ21EC014,Kabir Sharma,ECE,6.7,"Machine Learning, C++",No,None,0.0,Unplaced,2025
+1TJ23EC027,Chaitanya Patel,ECE,9.76,"Python, C++, Machine Learning, CSS, HTML",Yes,Accenture,7.22,Placed,2027
+1TJ22IS029,Meera Agarwal,ISE,8.54,"Java, HTML, Python, Data Science, CSS",No,Infosys,5.58,Placed,2026
+1TJ22ME016,Anjali Khan,ME,6.55,"Data Science, SQL, CSS, Python, HTML",No,None,0.0,Unplaced,2026
+1TJ24IS022,Suresh Kumar,ISE,7.4,"CSS, Data Science, HTML, C++",Yes,None,0.0,Unplaced,2028
+1TJ21EC015,Ishaan Mishra,ECE,7.06,"HTML, Java, CSS, SQL",Yes,TCS,5.11,Placed,2025
+1TJ24EC018,Rakesh Singh,ECE,8.81,"Python, HTML, Java, CSS, Machine Learning",Yes,TCS,6.08,Placed,2028
+1TJ21IS020,Varun Khan,ISE,7.39,"SQL, Java",Yes,Accenture,7.13,Placed,2025
+1TJ21ME017,Chaitanya Shetty,ME,7.71,"Data Science, Python, C++",No,Cognizant,5.37,Placed,2025
+1TJ23IS021,Vidya Kulkarni,ISE,9.95,"Data Science, SQL, C++",Yes,Infosys,5.45,Placed,2027
+1TJ22IS030,Rahul Desai,ISE,8.08,"JavaScript, CSS, Java",Yes,TCS,5.31,Placed,2026
+1TJ24CS030,Riya Prasad,CSE,6.22,"Java, Machine Learning, Python",Yes,None,0.0,Unplaced,2028
+1TJ23IS022,Divya Kumar,ISE,7.47,"Python, C++, HTML, Java, Machine Learning",No,Deloitte,8.35,Placed,2027
+1TJ22IS031,Sahana Reddy,ISE,8.7,"SQL, CSS, C++, Data Science",Yes,TCS,5.68,Placed,2026
+1TJ23CS036,Nandini Agarwal,CSE,6.78,"Machine Learning, Data Science, Python",Yes,None,0.0,Unplaced,2027
+1TJ22CS030,Pooja Rao,CSE,7.41,"SQL, HTML",No,None,0.0,Unplaced,2026
+1TJ23EC028,Devika Agarwal,ECE,6.99,"Python, C++",Yes,None,0.0,Unplaced,2027
+1TJ23AI030,Varun Iyer,AIML,8.49,"SQL, Java, Python, Data Science, Machine Learning",Yes,Accenture,7.16,Placed,2027
+1TJ22EC019,Aditya Verma,ECE,6.84,"CSS, SQL, C++, Java, Machine Learning",No,None,0.0,Unplaced,2026
+1TJ23CS037,John Iyer,CSE,7.1,"JavaScript, Machine Learning, SQL, CSS, Python",No,Amazon,16.15,Placed,2027
+1TJ23CS038,Mohan Shetty,CSE,7.39,"SQL, JavaScript, Machine Learning, C++, Python",No,Infosys,4.45,Placed,2027
+1TJ23IS023,Yash Khan,ISE,8.09,"Data Science, Python, CSS, Java",No,Cognizant,5.78,Placed,2027
+1TJ24ME016,Sagar Kumar,ME,7.3,"Data Science, Python, C++, SQL, HTML",No,Microsoft,19.33,Placed,2028
+1TJ22ME017,Rohit Rao,ME,7.76,"CSS, Data Science, SQL, Python, HTML",Yes,Wipro,5.46,Placed,2026
+1TJ21CS037,Aarav Iyer,CSE,7.5,"Machine Learning, Data Science, HTML",Yes,Infosys,5.04,Placed,2025
+1TJ24AI026,Harish Singh,AIML,6.45,"HTML, Python, Machine Learning, JavaScript",Yes,None,0.0,Unplaced,2028
+1TJ22IS032,Anjali Das,ISE,6.58,"Python, HTML",Yes,Infosys,5.1,Placed,2026
+1TJ22IS033,Siddharth Iyer,ISE,8.45,"CSS, Machine Learning, SQL",Yes,Wipro,5.32,Placed,2026
+1TJ23CS039,Anirudh Gowda,CSE,6.27,"SQL, Data Science",No,None,0.0,Unplaced,2027
